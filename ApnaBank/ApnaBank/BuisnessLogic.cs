@@ -8,7 +8,7 @@ using System.Configuration;
 using System.Data.OleDb;
 namespace ApnaBank
 {
-   
+    
     class BuisnessLogic
     {
         OleDbCommand cmd;

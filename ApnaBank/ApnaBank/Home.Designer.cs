@@ -1,4 +1,4 @@
-﻿namespace ApnaBank
+﻿namespace ApnaBank 
 {
     partial class Home
     {
